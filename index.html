@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyTube Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Parallax Hero Section -->
+    <section class="hero-section" id="heroSection">
+        <div class="parallax-bg" id="parallaxBg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">MyTube Player</h1>
+            <p class="hero-subtitle">Experience seamless video streaming</p>
+        </div>
+    </section>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Sidebar Toggle Button -->
+        <button class="sidebar-toggle" id="sidebarToggle">
+            <span class="toggle-icon"></span>
+        </button>
+
+        <!-- Main Content Area -->
+        <main class="content-area">
+            <!-- Video Player Section -->
+            <div class="player-section">
+                <div class="video-wrapper">
+                    <video id="videoPlayer" class="video-player" controls>
+                        <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <!-- Video Controls Info -->
+                <div class="video-info">
+                    <div class="info-row">
+                        <div class="status-container">
+                            <span class="label">Status:</span>
+                            <span class="status-text" id="statusText">Ready</span>
+                        </div>
+                        <div class="volume-container">
+                            <span class="label">Volume:</span>
+                            <span class="volume-text" id="volumeText">100%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Event Log Section -->
+            <div class="event-log-section">
+                <h2 class="section-title">Event Log</h2>
+                <div class="event-log" id="eventLog">
+                    <div class="event-item initial">System initialized</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h3>Suggested Videos</h3>
+            </div>
+            <div class="suggested-videos">
+                <div class="suggested-item">
+                    <div class="thumbnail">
+                        <div class="thumbnail-placeholder">01</div>
+                        <span class="duration">10:24</span>
+                    </div>
+                    <div class="suggested-info">
+                        <h4>Big Buck Bunny</h4>
+                        <p class="views">1.2M views</p>
+                    </div>
+                </div>
+                <div class="suggested-item">
+                    <div class="thumbnail">
+                        <div class="thumbnail-placeholder">02</div>
+                        <span class="duration">12:18</span>
+                    </div>
+                    <div class="suggested-info">
+                        <h4>Elephant's Dream</h4>
+                        <p class="views">890K views</p>
+                    </div>
+                </div>
+                <div class="suggested-item">
+                    <div class="thumbnail">
+                        <div class="thumbnail-placeholder">03</div>
+                        <span class="duration">14:33</span>
+                    </div>
+                    <div class="suggested-info">
+                        <h4>Sintel Short Film</h4>
+                        <p class="views">2.1M views</p>
+                    </div>
+                </div>
+                <div class="suggested-item">
+                    <div class="thumbnail">
+                        <div class="thumbnail-placeholder">04</div>
+                        <span class="duration">8:47</span>
+                    </div>
+                    <div class="suggested-info">
+                        <h4>Tears of Steel</h4>
+                        <p class="views">1.5M views</p>
+                    </div>
+                </div>
+                <div class="suggested-item">
+                    <div class="thumbnail">
+                        <div class="thumbnail-placeholder">05</div>
+                        <span class="duration">9:56</span>
+                    </div>
+                    <div class="suggested-info">
+                        <h4>For Bigger Blazes</h4>
+                        <p class="views">654K views</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
